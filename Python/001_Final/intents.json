@@ -1,0 +1,126 @@
+{
+    "intents":[
+        {
+            "tag":"greeting",
+            "patterns":["hello", "hi", "yo", "howdy", "greetings", "salutations", "whats up", "sup", "good morning","good afternoon", "hey", "hola","yoski"],
+            "responses":["yola","yo, broseph", "suuuup", "what up broski", "yoski broski","wyd brochacho","stop aura farming bro"]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["cya","bye","goodbye","i gotta go","see ya","cu","gtg","bye bye","toodles","talk to u later","ttyl","peace"],
+            "responses": ["bye brosidon","good day brosa parks","im gone brodie","see ya broseph brostar","duces dawg","go away"]
+        },
+        {
+            "tag": "first_wave",
+            "patterns": ["first wave", "victory ridge","outpost","first","past","wave"],
+            "responses":["the first wave was a moment in arc raiders's history where lethal robots fell from the sky, these were very rudementary and people learned to target their weaknesses",""]
+        },
+        {
+            "tag": "game",
+            "patterns": ["raiders","arc raiders","shooter","PVP","PVE","PVPVE","game"],
+            "responses":["Arc Raiders is a multi player PVPVE extraction shooter", "Arc Raiders is a surival shooter where you collect items around a map and attempt to escape", ""]
+        },
+        {
+            "tag": "seccond_wave",
+            "patterns": ["seccond","wave","seccond wave","new","current","now"],
+            "responses": ["the seccond wave of arc raiders is what the game is currenty set in, arc(robots) are now stronger and more advanced"]
+        },
+        {
+            "tag": "ARC",
+            "patterns": ["robot","ARC","arc","machine","machines","automations","enemies","bad guys"],
+            "responses": ["the ARC are robots made by an unknown ennemy to salvage natural ressources from earth and send them back into the sky, raiders theorize that they were sent by the people who escaped the ecological collapse right before the first wave."]
+        },
+        {
+            "tag": "wasp",
+            "patterns": ["wasp","arc wasp","rotary gun","light","annoying","basic","thrusters","drone"],
+            "responses": ["The Wasp is a small, thruster-power drone, flying in tidy patrols with other Wasps and the occasional Hornet. When engaged they switch to erratic flight patterns, making them a challenging target. They are equipped with light guns, and seem to actively scan for potential threats, sometimes mistaking humanoid statues for Raiders. The Wasp’s thrusters are exposed and unarmored, giving practiced Raiders a surefire way to send them crashing down."]
+        },
+        {
+            "tag": "hornet",
+            "patterns": ["hornet","taser","drone","stun","medium","arc hornet"],
+            "responses": ["The Hornet is a small flying drone equipped with protective armor on its front side. It sports an electric shock-weapon that stuns and damages its targets. It’s thought to be designed as an enhanced patrol unit, working with Wasps to neutralize immediate and potential threats to probing sites and other machines. Like the Wasp, damaging its thrusters inhibits its flying capabilities. However, since the front thrusters are covered in armor, it takes a steady hand and skilled shot to reach them."]
+        },
+        {
+            "tag": "rocketeer",
+            "patterns": ["rocketeer","rocket","missle","heavy","arc rocketeer","deadly"],
+            "responses": ["The Rocketeer is a large, heavily-armored, long range artillery machine. It dominates open spaces with its powerful missile launchers. It can target Raiders from afar, creating hazardous zones that force Raiders to stay on the move or seek cover. Like the Wasp and the Hornet, it sports thrusters to stay airborne. While these thrusters are technically weak spots, they are large and take a significant amount of firepower to destroy."]
+        },
+        {
+            "tag": "leaper",
+            "patterns": ["leaper","jump","pulse","leap","scary","menacing"],
+            "responses": ["The Leaper is an agile, four-legged brute, often found stomping around open areas. This ARC is equipped with a powerful shockwave pulse that hits anyone nearby, and can leap at Raiders across astonishing distances. Historically, most Raiders have learned to avoid it altogether."]
+        },
+        {
+            "tag":"bastion",
+            "patterns":["bastion", "arc bastion","big gun","turtle","arc bastion","swiss cheese"],
+            "responses":["Covered in thick plating, the Bastion is a fortress on legs. While it may be slow, it absolutely dominates wherever it patrols with heavy gatling-gun fire; turning anyone who gets in its way into Swiss cheese."]
+        },
+        {
+            "tag":"bombardier",
+            "patterns":["bombardier","arc bombardier","air strike","bombs","artillery"],
+            "responses":["Several theories exist as to how and why ARC deploys its Bombardiers, though all agree that it is a lethal piece of machinery that has sent countless Raiders to the infirmary."]
+        },
+        {
+            "tag":"queen",
+            "patterns":["queen","arc queen","harvester","scary","laser","six legs","seccond biggest"],
+            "responses":["One of the largest of the ARC. Only found guarding the Harvester during the relevant Event. Incredibly durable and lethal."]
+        },
+        {
+            "tag":"matriarch",
+            "patterns":["matriarch","arc matriarch","king","gas","gigantic","biggest"],
+            "responses":["he Matriarch is an imposing ARC machine that makes the Queen look friendly and can be found during a specific map condition."]
+        },
+        {
+            "tag":"baron",
+            "patterns":["baron","old robot","husk","early","buried robot"],
+            "responses":["The pinnacle of ARC's machines during the First Wave, the Baron was a powerful six-legged mechanical walker. With its imposing appearance, powerful attacks, and surprisingly adaptive behavior, the Baron was a formidable foe for First Wave Raiders."]
+        },
+        {
+            "tag":"buried_city",
+            "patterns":["buried city","map","city","sand","rooftops","buildings"],
+            "responses":["quite unlike the cold steel spires of the Exo '''Buried City''' is a map set in a pre-collapse city now covered in sand dunes. This map unlocks after playing 6 rounds. ..."]
+        },
+        {
+            "tag":"dam_battlegrounds",
+            "patterns":["dam","dam battleground","swamp","starting map","first unlock"],
+            "responses":["Dam Battlegrounds is the first map that raiders will encounter. It features swamps, forests, and a range of structures."]
+        },
+        {
+            "tag":"blue_gate",
+            "patterns":["gate","blue gate","blue","underground","plants"],
+            "responses":["The Blue Gate is a map located higher up in the mountains featuring open areas, small towns, tunnels, and underground complexes. This map unlocks after 18 rounds."]
+        },
+        {
+            "tag":"spaceport",
+            "patterns":["spaceport","space","tons of arc","event","loot"],
+            "responses":["Spaceport is a map set in a derelict launch facility filled with old technology across different industrial locations. This map unlocks after 12 rounds."]
+        },
+        {
+            "tag":"stella_montis",
+            "patterns":["underground map","stella montis","close range","hostile","everyones a dick"],
+            "responses":["Carved deep into the mountainside, Stella Montis looms silently over the valley below. Its vast scale hints at some grand intent, but the last occupants seemingly sealed it away from the world, leaving what lies within largely unknown."]
+        },
+        {
+            "tag":"stitcher",
+            "patterns":["best gun","small","automatic","close range","bad at range","light ammo","smg","stitcher"],
+            "responses":["The Stitcher is a fully automatic submachine gun that uses light ammo."]
+        },
+        {
+            "tag":"rattler",
+            "patterns":["medium ammo","asault rifle","shit","worst","medium range","rattler"],
+            "responses":["The Rattler is an assault rifle which uses medium ammo. A very solid assault rifle, often described as a cheaper alternative to the Tempest. It offers good damage output and accuracy, but is difficult to use effectively unless upgraded to level 3 or 4."]
+        },
+        {
+            "tag":"kettle",
+            "patterns":["light ammo","single fire","semi auto","close range","kettle","weird gun","assault rifle"],
+            "responses":["The Kettle is a semi-automatic assault rifle which uses light ammo. It boasts a higher stealth rating, but lower bullet velocity than other assault rifles."]
+        },
+        {
+            "tag":"ferro",
+            "patterns":["ferro","heavy ammo","big","sniper","one shot","long range"],
+            "responses":["The Ferro is a break-action battle rifle that uses heavy ammo. The most commonly used weapon in Arc Raiders. Upgrading it to level IV is cheaper than crafting an Anvil I. It is very effective against ARC enemies, though it is usually superseded by the Anvil and the Renegade."]
+        }
+    
+    ]
+
+}

@@ -1,0 +1,5 @@
+name = input("whos having a birthday? ")
+print ("happy birthday to you")
+print ("happy birthday to you")
+print ("happy birthday, "+name)
+print ("happy birthday to you")

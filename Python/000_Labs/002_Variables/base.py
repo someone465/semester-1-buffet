@@ -1,0 +1,8 @@
+lin1 = ("Got me breathing with dragons")
+print(lin1)
+print ("I'll crack the egg in your basket, you b******")
+lin3 = ("I'm Marilyn Manson with madness")
+print (lin3)
+lin5 = ("Now just imagine the magic I light to asses")
+print (lin5)
+print("Don't ask for your favorite rapper (he dead)")
